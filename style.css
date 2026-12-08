@@ -272,6 +272,10 @@ a:focus-visible {
     }
 }
 
-
+#loginForm button[type="submit"]:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
 
 
