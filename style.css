@@ -1,4 +1,9 @@
-```css
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 * {
@@ -236,20 +241,36 @@ a:focus-visible {
 /* Responsive design */
 
 @media (max-width: 480px) {
+    .login-container {
+        padding: 18px 12px;
+    }
+
     .login-card {
-        padding: 35px 24px;
+        padding: 30px 20px;
+        border-radius: 14px;
+    }
+
+    .brand h1 {
+        font-size: 26px;
     }
 
     .heading h2 {
-        font-size: 22px;
+        font-size: 21px;
     }
 
     .form-options {
-        font-size: 11px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .login-button {
+        padding: 14px;
+    }
+
+    .footer-text {
+        margin-top: 25px;
     }
 }
-```
-
 
 
 
