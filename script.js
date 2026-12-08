@@ -22,7 +22,7 @@ loginForm.addEventListener("submit", function (event) {
     }
 
     message.style.color = "#52734d";
-    message.textContent = "Login successful! Welcome to VELORA.";
+    message.textContent = "Demo login successful! Real authentication requires a backend.";
 });
 
 // Forgot Password
@@ -39,4 +39,13 @@ document.getElementById("createAccount").addEventListener("click", function (eve
 
     message.style.color = "#b18a52";
     message.textContent = "Account registration will be available soon.";
+});
+
+// Clear old messages when the user edits the form
+emailInput.addEventListener("input", function () {
+    message.textContent = "";
+});
+
+passwordInput.addEventListener("input", function () {
+    message.textContent = "";
 });
